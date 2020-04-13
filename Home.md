@@ -1,2 +1,2 @@
 Welcome to the testwebhook wiki!
-test text
+Testing Webhook
